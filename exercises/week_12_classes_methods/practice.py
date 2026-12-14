@@ -14,7 +14,7 @@ class Point:
     # 1. Instance Methods: Distance from the Origin
     def distance_from_origin(self):
         # TODO: Return the distance from this point to (0, 0).
-        pass
+        return float((self.x**2+self.y**2)**1/2)
 
     # 2. Modifiers: Move a Point
     def move(self, dx, dy):
